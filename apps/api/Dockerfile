@@ -7,7 +7,7 @@
 #    development  - цель для docker-compose.dev.yml (dev-зависимости, reload)
 #    production   - финал: только runtime, non-root, без компилятора
 
-FROM python:3.11-slim-bookworm@sha256:2e32f7d302adc1c37428355c1e646897c0c53f4fd60b6a551245fb90ee129f91 AS base
+FROM python:3.13-slim-bookworm@sha256:f0fa218d5b06f9b9235024fa061cde2cb141f726de52134471053d2d9b5324a3 AS base
 
 # Python-строго-3.11: образ 3.11-slim гарантирует нужную версию.
 ENV PYTHONUNBUFFERED=1 \
